@@ -1,0 +1,35 @@
+model,term,odds_ratio,ci_low,ci_high,p_value
+M1 race only,race[Asian],1.248,0.995,1.565,0.0556
+M1 race only,race[Black],1.802,1.487,2.186,0.0
+M1 race only,race[Latino],1.302,1.171,1.448,0.0
+M1 race only,race[Multi-Racial],1.02,0.625,1.666,0.9366
+M1 race only,race[Native American],0.67,0.554,0.81,0.0
+M1 race only,race[Other],1.181,0.86,1.621,0.3051
+M2 + bed supply,race[Asian],1.237,1.026,1.492,0.026
+M2 + bed supply,race[Black],1.999,1.658,2.41,0.0
+M2 + bed supply,race[Latino],1.379,1.24,1.533,0.0
+M2 + bed supply,race[Multi-Racial],1.028,0.642,1.648,0.9071
+M2 + bed supply,race[Native American],0.713,0.593,0.858,0.0003
+M2 + bed supply,race[Other],1.083,0.77,1.524,0.6455
+M2 + bed supply,bedc,1.493,1.406,1.585,0.0
+M3 + beds x race,race[Asian],1.236,1.017,1.501,0.033
+M3 + beds x race,race[Black],1.963,1.665,2.314,0.0
+M3 + beds x race,race[Latino],1.383,1.246,1.535,0.0
+M3 + beds x race,race[Multi-Racial],1.02,0.648,1.608,0.9306
+M3 + beds x race,race[Native American],0.708,0.588,0.851,0.0002
+M3 + beds x race,race[Other],1.044,0.756,1.443,0.7927
+M3 + beds x race,bedc,1.476,1.338,1.628,0.0
+M3 + beds x race,bedc x race[Asian],1.018,0.845,1.226,0.8545
+M3 + beds x race,bedc x race[Black],0.947,0.824,1.088,0.4385
+M3 + beds x race,bedc x race[Latino],1.044,0.934,1.165,0.4501
+M3 + beds x race,bedc x race[Multi-Racial],1.157,0.799,1.676,0.4412
+M3 + beds x race,bedc x race[Native American],0.933,0.802,1.087,0.3735
+M3 + beds x race,bedc x race[Other],1.143,0.844,1.549,0.3883
+M4 + chronic homelessness,race[Asian],1.24,1.026,1.499,0.0258
+M4 + chronic homelessness,race[Black],2.011,1.655,2.443,0.0
+M4 + chronic homelessness,race[Latino],1.385,1.245,1.541,0.0
+M4 + chronic homelessness,race[Multi-Racial],1.03,0.645,1.647,0.9004
+M4 + chronic homelessness,race[Native American],0.71,0.588,0.858,0.0004
+M4 + chronic homelessness,race[Other],1.083,0.77,1.524,0.6452
+M4 + chronic homelessness,bedc,1.483,1.395,1.576,0.0
+M4 + chronic homelessness,ch_share,0.788,0.39,1.593,0.5069

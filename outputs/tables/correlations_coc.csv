@@ -1,0 +1,5 @@
+variable,unsheltered_rate,bed_per_100_unhoused,unhoused_total,ch_share
+unsheltered_rate,1.0,-0.917,0.249,-0.02
+bed_per_100_unhoused,-0.917,1.0,-0.118,-0.051
+unhoused_total,0.249,-0.118,1.0,0.33
+ch_share,-0.02,-0.051,0.33,1.0

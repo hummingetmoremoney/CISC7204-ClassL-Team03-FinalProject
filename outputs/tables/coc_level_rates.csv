@@ -1,0 +1,38 @@
+coc,coc_name,coc_category,count_type,unhoused_total,bed_per_100_unhoused,ch_share,sheltered,unsheltered,unsheltered_rate
+CA-501,San Francisco CoC,Major City CoC,Sheltered and Unsheltered Count,8323.0,52.51,0.3591,3969.0,4354.0,0.5231
+CA-502,"Oakland, Berkeley/Alameda County CoC",Major City CoC,Sheltered and Unsheltered Count,9450.0,36.74,0.4055,3107.0,6343.0,0.6712
+CA-503,Sacramento City & County CoC,Major City CoC,Sheltered and Unsheltered Count,6615.0,49.3,0.2379,2671.0,3944.0,0.5962
+CA-504,"Santa Rosa, Petaluma/Sonoma County CoC",Other Largely Urban CoC,Sheltered and Unsheltered Count,2522.0,49.33,0.2403,945.0,1577.0,0.6253
+CA-505,Richmond/Contra Costa County CoC,Largely Suburban CoC,Sheltered and Unsheltered Count,2843.0,36.44,0.5723,884.0,1959.0,0.6891
+CA-506,"Salinas/Monterey, San Benito Counties CoC",Largely Rural CoC,Sheltered and Unsheltered Count,3057.0,28.62,0.3595,678.0,2379.0,0.7782
+CA-507,Marin County CoC,Largely Suburban CoC,Sheltered and Unsheltered Count,1090.0,28.62,0.1991,302.0,788.0,0.7229
+CA-508,Watsonville/Santa Cruz City & County CoC,Largely Suburban CoC,Sheltered and Unsheltered Count,1850.0,23.24,0.3838,365.0,1485.0,0.8027
+CA-509,Mendocino County CoC,Largely Rural CoC,Sheltered and Unsheltered Count,774.0,33.2,0.199,222.0,552.0,0.7132
+CA-510,"Turlock, Modesto/Stanislaus County CoC",Largely Suburban CoC,Sheltered and Unsheltered Count,2052.0,63.79,0.27,1072.0,980.0,0.4776
+CA-511,Stockton/San Joaquin County CoC,Largely Suburban CoC,Sheltered and Unsheltered Count,4732.0,37.45,0.2297,1263.0,3469.0,0.7331
+CA-512,Daly/San Mateo County CoC,Largely Suburban CoC,Sheltered and Unsheltered Count,2130.0,52.21,0.3343,985.0,1145.0,0.5376
+CA-513,"Visalia/Kings, Tulare Counties CoC",Largely Suburban CoC,Sheltered and Unsheltered Count,1672.0,27.63,0.2799,331.0,1341.0,0.802
+CA-515,Rocklin/Roseville/Placer County CoC,Largely Suburban CoC,Sheltered and Unsheltered Count,702.0,50.43,0.3718,336.0,366.0,0.5214
+CA-517,Napa City & County CoC,Other Largely Urban CoC,Sheltered and Unsheltered Count,414.0,64.25,0.5097,211.0,203.0,0.4903
+CA-518,Vallejo/Solano County CoC,Largely Suburban CoC,Sheltered and Unsheltered Count,1725.0,19.65,0.2922,289.0,1436.0,0.8325
+CA-520,Merced City & County CoC,Largely Suburban CoC,Sheltered and Unsheltered Count,837.0,55.68,0.3441,409.0,428.0,0.5114
+CA-521,"Davis, Woodland/Yolo County CoC",Largely Suburban CoC,Sheltered and Unsheltered Count,942.0,32.59,0.4087,309.0,633.0,0.672
+CA-522,Humboldt County CoC,Largely Rural CoC,Sheltered and Unsheltered Count,1573.0,27.08,0.3503,379.0,1194.0,0.7591
+CA-523,"Colusa, Glenn, Trinity Counties CoC",Largely Rural CoC,Sheltered and Unsheltered Count,248.0,56.45,0.2742,119.0,129.0,0.5202
+CA-525,El Dorado County CoC,Largely Rural CoC,Sheltered and Unsheltered Count,284.0,69.72,0.2113,149.0,135.0,0.4754
+CA-526,"Amador, Calaveras, Mariposa, Tuolumne Counties CoC",Largely Rural CoC,Sheltered and Unsheltered Count,719.0,37.13,0.128,194.0,525.0,0.7302
+CA-529,Lake County CoC,Largely Rural CoC,Sheltered and Unsheltered Count,604.0,35.26,0.2798,169.0,435.0,0.7202
+CA-530,"Alpine, Inyo, Mono Counties CoC",Largely Rural CoC,Sheltered and Unsheltered Count,106.0,35.85,0.1509,37.0,69.0,0.6509
+CA-531,Nevada County CoC,Largely Rural CoC,Sheltered and Unsheltered Count,516.0,49.22,0.3508,258.0,258.0,0.5
+CA-600,Los Angeles City & County CoC,Major City CoC,Sheltered and Unsheltered Count,71201.0,37.37,0.4189,21692.0,49509.0,0.6953
+CA-601,San Diego City and County CoC,Major City CoC,Sheltered and Unsheltered Count,10605.0,54.13,0.3545,4495.0,6110.0,0.5761
+CA-602,"Santa Ana, Anaheim/Orange County CoC",Largely Suburban CoC,Sheltered and Unsheltered Count,7322.0,52.87,0.3383,3149.0,4173.0,0.5699
+CA-603,Santa Maria/Santa Barbara County CoC,Largely Suburban CoC,Sheltered and Unsheltered Count,2119.0,42.94,0.3247,787.0,1332.0,0.6286
+CA-604,Bakersfield/Kern County CoC,Major City CoC,Sheltered and Unsheltered Count,2669.0,43.27,0.2952,1006.0,1663.0,0.6231
+CA-606,Long Beach CoC,Major City CoC,Sheltered and Unsheltered Count,3376.0,32.08,0.5136,921.0,2455.0,0.7272
+CA-607,Pasadena CoC,Other Largely Urban CoC,Sheltered and Unsheltered Count,556.0,40.11,0.4317,235.0,321.0,0.5773
+CA-609,San Bernardino City & County CoC,Largely Suburban CoC,Sheltered and Unsheltered Count,4255.0,30.74,0.4555,1200.0,3055.0,0.718
+CA-611,"Oxnard, San Buenaventura/Ventura County CoC",Other Largely Urban CoC,Sheltered and Unsheltered Count,2358.0,55.47,0.4419,927.0,1431.0,0.6069
+CA-612,Glendale CoC,Other Largely Urban CoC,Sheltered and Unsheltered Count,175.0,69.14,0.2857,95.0,80.0,0.4571
+CA-613,Imperial County CoC,Largely Suburban CoC,Sheltered and Unsheltered Count,1508.0,28.98,0.3336,133.0,1375.0,0.9118
+CA-614,San Luis Obispo County CoC,Largely Suburban CoC,Sheltered and Unsheltered Count,1175.0,30.89,0.3021,375.0,800.0,0.6809

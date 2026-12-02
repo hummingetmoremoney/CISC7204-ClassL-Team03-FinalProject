@@ -1,0 +1,309 @@
+coc,coc_name,count_type,race,sheltered,unsheltered,total
+CA-500,San Jose/Santa Clara City & County CoC,Sheltered-Only Count,Asian,146.0,0.0,146.0
+CA-500,San Jose/Santa Clara City & County CoC,Sheltered-Only Count,Black,357.0,0.0,357.0
+CA-500,San Jose/Santa Clara City & County CoC,Sheltered-Only Count,Latino,1730.0,0.0,1730.0
+CA-500,San Jose/Santa Clara City & County CoC,Sheltered-Only Count,Multi-Racial,91.0,0.0,91.0
+CA-500,San Jose/Santa Clara City & County CoC,Sheltered-Only Count,Native American,63.0,0.0,63.0
+CA-500,San Jose/Santa Clara City & County CoC,Sheltered-Only Count,Other,30.0,0.0,30.0
+CA-500,San Jose/Santa Clara City & County CoC,Sheltered-Only Count,White,576.0,0.0,576.0
+CA-501,San Francisco CoC,Sheltered and Unsheltered Count,Asian,178.0,153.0,331.0
+CA-501,San Francisco CoC,Sheltered and Unsheltered Count,Black,982.0,989.0,1971.0
+CA-501,San Francisco CoC,Sheltered and Unsheltered Count,Latino,1470.0,1353.0,2823.0
+CA-501,San Francisco CoC,Sheltered and Unsheltered Count,Multi-Racial,105.0,206.0,311.0
+CA-501,San Francisco CoC,Sheltered and Unsheltered Count,Native American,55.0,125.0,180.0
+CA-501,San Francisco CoC,Sheltered and Unsheltered Count,Other,76.0,200.0,276.0
+CA-501,San Francisco CoC,Sheltered and Unsheltered Count,White,1103.0,1328.0,2431.0
+CA-502,"Oakland, Berkeley/Alameda County CoC",Sheltered and Unsheltered Count,Asian,102.0,341.0,443.0
+CA-502,"Oakland, Berkeley/Alameda County CoC",Sheltered and Unsheltered Count,Black,1549.0,2276.0,3825.0
+CA-502,"Oakland, Berkeley/Alameda County CoC",Sheltered and Unsheltered Count,Latino,642.0,1487.0,2129.0
+CA-502,"Oakland, Berkeley/Alameda County CoC",Sheltered and Unsheltered Count,Multi-Racial,120.0,204.0,324.0
+CA-502,"Oakland, Berkeley/Alameda County CoC",Sheltered and Unsheltered Count,Native American,51.0,69.0,120.0
+CA-502,"Oakland, Berkeley/Alameda County CoC",Sheltered and Unsheltered Count,Other,34.0,119.0,153.0
+CA-502,"Oakland, Berkeley/Alameda County CoC",Sheltered and Unsheltered Count,White,609.0,1847.0,2456.0
+CA-503,Sacramento City & County CoC,Sheltered and Unsheltered Count,Asian,46.0,93.0,139.0
+CA-503,Sacramento City & County CoC,Sheltered and Unsheltered Count,Black,1122.0,1059.0,2181.0
+CA-503,Sacramento City & County CoC,Sheltered and Unsheltered Count,Latino,551.0,438.0,989.0
+CA-503,Sacramento City & County CoC,Sheltered and Unsheltered Count,Multi-Racial,151.0,177.0,328.0
+CA-503,Sacramento City & County CoC,Sheltered and Unsheltered Count,Native American,38.0,88.0,126.0
+CA-503,Sacramento City & County CoC,Sheltered and Unsheltered Count,Other,46.0,38.0,84.0
+CA-503,Sacramento City & County CoC,Sheltered and Unsheltered Count,White,717.0,2051.0,2768.0
+CA-504,"Santa Rosa, Petaluma/Sonoma County CoC",Sheltered and Unsheltered Count,Asian,10.0,44.0,54.0
+CA-504,"Santa Rosa, Petaluma/Sonoma County CoC",Sheltered and Unsheltered Count,Black,94.0,93.0,187.0
+CA-504,"Santa Rosa, Petaluma/Sonoma County CoC",Sheltered and Unsheltered Count,Latino,269.0,504.0,773.0
+CA-504,"Santa Rosa, Petaluma/Sonoma County CoC",Sheltered and Unsheltered Count,Multi-Racial,44.0,93.0,137.0
+CA-504,"Santa Rosa, Petaluma/Sonoma County CoC",Sheltered and Unsheltered Count,Native American,42.0,105.0,147.0
+CA-504,"Santa Rosa, Petaluma/Sonoma County CoC",Sheltered and Unsheltered Count,Other,10.0,28.0,38.0
+CA-504,"Santa Rosa, Petaluma/Sonoma County CoC",Sheltered and Unsheltered Count,White,476.0,710.0,1186.0
+CA-505,Richmond/Contra Costa County CoC,Sheltered and Unsheltered Count,Asian,16.0,9.0,25.0
+CA-505,Richmond/Contra Costa County CoC,Sheltered and Unsheltered Count,Black,332.0,611.0,943.0
+CA-505,Richmond/Contra Costa County CoC,Sheltered and Unsheltered Count,Latino,179.0,424.0,603.0
+CA-505,Richmond/Contra Costa County CoC,Sheltered and Unsheltered Count,Multi-Racial,39.0,42.0,81.0
+CA-505,Richmond/Contra Costa County CoC,Sheltered and Unsheltered Count,Native American,8.0,30.0,38.0
+CA-505,Richmond/Contra Costa County CoC,Sheltered and Unsheltered Count,Other,13.0,17.0,30.0
+CA-505,Richmond/Contra Costa County CoC,Sheltered and Unsheltered Count,White,297.0,826.0,1123.0
+CA-506,"Salinas/Monterey, San Benito Counties CoC",Sheltered and Unsheltered Count,Asian,15.0,52.0,67.0
+CA-506,"Salinas/Monterey, San Benito Counties CoC",Sheltered and Unsheltered Count,Black,39.0,239.0,278.0
+CA-506,"Salinas/Monterey, San Benito Counties CoC",Sheltered and Unsheltered Count,Latino,433.0,1338.0,1771.0
+CA-506,"Salinas/Monterey, San Benito Counties CoC",Sheltered and Unsheltered Count,Multi-Racial,23.0,120.0,143.0
+CA-506,"Salinas/Monterey, San Benito Counties CoC",Sheltered and Unsheltered Count,Native American,7.0,48.0,55.0
+CA-506,"Salinas/Monterey, San Benito Counties CoC",Sheltered and Unsheltered Count,Other,6.0,45.0,51.0
+CA-506,"Salinas/Monterey, San Benito Counties CoC",Sheltered and Unsheltered Count,White,155.0,537.0,692.0
+CA-507,Marin County CoC,Sheltered and Unsheltered Count,Asian,9.0,24.0,33.0
+CA-507,Marin County CoC,Sheltered and Unsheltered Count,Black,44.0,145.0,189.0
+CA-507,Marin County CoC,Sheltered and Unsheltered Count,Latino,146.0,170.0,316.0
+CA-507,Marin County CoC,Sheltered and Unsheltered Count,Multi-Racial,6.0,13.0,19.0
+CA-507,Marin County CoC,Sheltered and Unsheltered Count,Native American,3.0,18.0,21.0
+CA-507,Marin County CoC,Sheltered and Unsheltered Count,Other,2.0,22.0,24.0
+CA-507,Marin County CoC,Sheltered and Unsheltered Count,White,92.0,396.0,488.0
+CA-508,Watsonville/Santa Cruz City & County CoC,Sheltered and Unsheltered Count,Asian,0.0,48.0,48.0
+CA-508,Watsonville/Santa Cruz City & County CoC,Sheltered and Unsheltered Count,Black,9.0,86.0,95.0
+CA-508,Watsonville/Santa Cruz City & County CoC,Sheltered and Unsheltered Count,Latino,189.0,555.0,744.0
+CA-508,Watsonville/Santa Cruz City & County CoC,Sheltered and Unsheltered Count,Multi-Racial,4.0,34.0,38.0
+CA-508,Watsonville/Santa Cruz City & County CoC,Sheltered and Unsheltered Count,Native American,6.0,34.0,40.0
+CA-508,Watsonville/Santa Cruz City & County CoC,Sheltered and Unsheltered Count,Other,2.0,18.0,20.0
+CA-508,Watsonville/Santa Cruz City & County CoC,Sheltered and Unsheltered Count,White,155.0,710.0,865.0
+CA-509,Mendocino County CoC,Sheltered and Unsheltered Count,Asian,0.0,0.0,0.0
+CA-509,Mendocino County CoC,Sheltered and Unsheltered Count,Black,5.0,2.0,7.0
+CA-509,Mendocino County CoC,Sheltered and Unsheltered Count,Latino,40.0,15.0,55.0
+CA-509,Mendocino County CoC,Sheltered and Unsheltered Count,Multi-Racial,7.0,5.0,12.0
+CA-509,Mendocino County CoC,Sheltered and Unsheltered Count,Native American,31.0,254.0,285.0
+CA-509,Mendocino County CoC,Sheltered and Unsheltered Count,Other,1.0,2.0,3.0
+CA-509,Mendocino County CoC,Sheltered and Unsheltered Count,White,138.0,274.0,412.0
+CA-510,"Turlock, Modesto/Stanislaus County CoC",Sheltered and Unsheltered Count,Asian,10.0,20.0,30.0
+CA-510,"Turlock, Modesto/Stanislaus County CoC",Sheltered and Unsheltered Count,Black,120.0,87.0,207.0
+CA-510,"Turlock, Modesto/Stanislaus County CoC",Sheltered and Unsheltered Count,Latino,359.0,253.0,612.0
+CA-510,"Turlock, Modesto/Stanislaus County CoC",Sheltered and Unsheltered Count,Multi-Racial,82.0,72.0,154.0
+CA-510,"Turlock, Modesto/Stanislaus County CoC",Sheltered and Unsheltered Count,Native American,15.0,40.0,55.0
+CA-510,"Turlock, Modesto/Stanislaus County CoC",Sheltered and Unsheltered Count,Other,12.0,13.0,25.0
+CA-510,"Turlock, Modesto/Stanislaus County CoC",Sheltered and Unsheltered Count,White,474.0,495.0,969.0
+CA-511,Stockton/San Joaquin County CoC,Sheltered and Unsheltered Count,Asian,18.0,86.0,104.0
+CA-511,Stockton/San Joaquin County CoC,Sheltered and Unsheltered Count,Black,280.0,617.0,897.0
+CA-511,Stockton/San Joaquin County CoC,Sheltered and Unsheltered Count,Latino,487.0,1153.0,1640.0
+CA-511,Stockton/San Joaquin County CoC,Sheltered and Unsheltered Count,Multi-Racial,31.0,119.0,150.0
+CA-511,Stockton/San Joaquin County CoC,Sheltered and Unsheltered Count,Native American,14.0,138.0,152.0
+CA-511,Stockton/San Joaquin County CoC,Sheltered and Unsheltered Count,Other,15.0,68.0,83.0
+CA-511,Stockton/San Joaquin County CoC,Sheltered and Unsheltered Count,White,418.0,1288.0,1706.0
+CA-512,Daly/San Mateo County CoC,Sheltered and Unsheltered Count,Asian,34.0,15.0,49.0
+CA-512,Daly/San Mateo County CoC,Sheltered and Unsheltered Count,Black,124.0,127.0,251.0
+CA-512,Daly/San Mateo County CoC,Sheltered and Unsheltered Count,Latino,449.0,729.0,1178.0
+CA-512,Daly/San Mateo County CoC,Sheltered and Unsheltered Count,Multi-Racial,17.0,20.0,37.0
+CA-512,Daly/San Mateo County CoC,Sheltered and Unsheltered Count,Native American,7.0,10.0,17.0
+CA-512,Daly/San Mateo County CoC,Sheltered and Unsheltered Count,Other,80.0,26.0,106.0
+CA-512,Daly/San Mateo County CoC,Sheltered and Unsheltered Count,White,274.0,218.0,492.0
+CA-513,"Visalia/Kings, Tulare Counties CoC",Sheltered and Unsheltered Count,Asian,2.0,10.0,12.0
+CA-513,"Visalia/Kings, Tulare Counties CoC",Sheltered and Unsheltered Count,Black,27.0,117.0,144.0
+CA-513,"Visalia/Kings, Tulare Counties CoC",Sheltered and Unsheltered Count,Latino,199.0,617.0,816.0
+CA-513,"Visalia/Kings, Tulare Counties CoC",Sheltered and Unsheltered Count,Multi-Racial,7.0,44.0,51.0
+CA-513,"Visalia/Kings, Tulare Counties CoC",Sheltered and Unsheltered Count,Native American,5.0,42.0,47.0
+CA-513,"Visalia/Kings, Tulare Counties CoC",Sheltered and Unsheltered Count,Other,3.0,6.0,9.0
+CA-513,"Visalia/Kings, Tulare Counties CoC",Sheltered and Unsheltered Count,White,88.0,505.0,593.0
+CA-514,Fresno City & County/Madera County CoC,Sheltered-Only Count,Asian,46.0,0.0,46.0
+CA-514,Fresno City & County/Madera County CoC,Sheltered-Only Count,Black,263.0,0.0,263.0
+CA-514,Fresno City & County/Madera County CoC,Sheltered-Only Count,Latino,771.0,0.0,771.0
+CA-514,Fresno City & County/Madera County CoC,Sheltered-Only Count,Multi-Racial,41.0,0.0,41.0
+CA-514,Fresno City & County/Madera County CoC,Sheltered-Only Count,Native American,34.0,0.0,34.0
+CA-514,Fresno City & County/Madera County CoC,Sheltered-Only Count,Other,7.0,0.0,7.0
+CA-514,Fresno City & County/Madera County CoC,Sheltered-Only Count,White,385.0,0.0,385.0
+CA-515,Rocklin/Roseville/Placer County CoC,Sheltered and Unsheltered Count,Asian,5.0,8.0,13.0
+CA-515,Rocklin/Roseville/Placer County CoC,Sheltered and Unsheltered Count,Black,29.0,15.0,44.0
+CA-515,Rocklin/Roseville/Placer County CoC,Sheltered and Unsheltered Count,Latino,47.0,49.0,96.0
+CA-515,Rocklin/Roseville/Placer County CoC,Sheltered and Unsheltered Count,Multi-Racial,28.0,18.0,46.0
+CA-515,Rocklin/Roseville/Placer County CoC,Sheltered and Unsheltered Count,Native American,3.0,10.0,13.0
+CA-515,Rocklin/Roseville/Placer County CoC,Sheltered and Unsheltered Count,Other,2.0,7.0,9.0
+CA-515,Rocklin/Roseville/Placer County CoC,Sheltered and Unsheltered Count,White,222.0,259.0,481.0
+CA-516,"Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC",Sheltered-Only Count,Asian,2.0,0.0,2.0
+CA-516,"Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC",Sheltered-Only Count,Black,54.0,0.0,54.0
+CA-516,"Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC",Sheltered-Only Count,Latino,76.0,0.0,76.0
+CA-516,"Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC",Sheltered-Only Count,Multi-Racial,64.0,0.0,64.0
+CA-516,"Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC",Sheltered-Only Count,Native American,117.0,0.0,117.0
+CA-516,"Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC",Sheltered-Only Count,Other,7.0,0.0,7.0
+CA-516,"Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC",Sheltered-Only Count,White,650.0,0.0,650.0
+CA-517,Napa City & County CoC,Sheltered and Unsheltered Count,Asian,2.0,0.0,2.0
+CA-517,Napa City & County CoC,Sheltered and Unsheltered Count,Black,10.0,3.0,13.0
+CA-517,Napa City & County CoC,Sheltered and Unsheltered Count,Latino,85.0,51.0,136.0
+CA-517,Napa City & County CoC,Sheltered and Unsheltered Count,Multi-Racial,4.0,5.0,9.0
+CA-517,Napa City & County CoC,Sheltered and Unsheltered Count,Native American,10.0,10.0,20.0
+CA-517,Napa City & County CoC,Sheltered and Unsheltered Count,Other,3.0,2.0,5.0
+CA-517,Napa City & County CoC,Sheltered and Unsheltered Count,White,97.0,132.0,229.0
+CA-518,Vallejo/Solano County CoC,Sheltered and Unsheltered Count,Asian,7.0,22.0,29.0
+CA-518,Vallejo/Solano County CoC,Sheltered and Unsheltered Count,Black,89.0,368.0,457.0
+CA-518,Vallejo/Solano County CoC,Sheltered and Unsheltered Count,Latino,40.0,276.0,316.0
+CA-518,Vallejo/Solano County CoC,Sheltered and Unsheltered Count,Multi-Racial,21.0,27.0,48.0
+CA-518,Vallejo/Solano County CoC,Sheltered and Unsheltered Count,Native American,3.0,33.0,36.0
+CA-518,Vallejo/Solano County CoC,Sheltered and Unsheltered Count,Other,1.0,35.0,36.0
+CA-518,Vallejo/Solano County CoC,Sheltered and Unsheltered Count,White,128.0,675.0,803.0
+CA-519,"Chico, Paradise/Butte County CoC",Sheltered-Only Count,Asian,12.0,0.0,12.0
+CA-519,"Chico, Paradise/Butte County CoC",Sheltered-Only Count,Black,47.0,0.0,47.0
+CA-519,"Chico, Paradise/Butte County CoC",Sheltered-Only Count,Latino,109.0,0.0,109.0
+CA-519,"Chico, Paradise/Butte County CoC",Sheltered-Only Count,Multi-Racial,46.0,0.0,46.0
+CA-519,"Chico, Paradise/Butte County CoC",Sheltered-Only Count,Native American,26.0,0.0,26.0
+CA-519,"Chico, Paradise/Butte County CoC",Sheltered-Only Count,Other,5.0,0.0,5.0
+CA-519,"Chico, Paradise/Butte County CoC",Sheltered-Only Count,White,556.0,0.0,556.0
+CA-520,Merced City & County CoC,Sheltered and Unsheltered Count,Asian,7.0,4.0,11.0
+CA-520,Merced City & County CoC,Sheltered and Unsheltered Count,Black,57.0,66.0,123.0
+CA-520,Merced City & County CoC,Sheltered and Unsheltered Count,Latino,87.0,197.0,284.0
+CA-520,Merced City & County CoC,Sheltered and Unsheltered Count,Multi-Racial,120.0,3.0,123.0
+CA-520,Merced City & County CoC,Sheltered and Unsheltered Count,Native American,4.0,16.0,20.0
+CA-520,Merced City & County CoC,Sheltered and Unsheltered Count,Other,4.0,6.0,10.0
+CA-520,Merced City & County CoC,Sheltered and Unsheltered Count,White,130.0,136.0,266.0
+CA-521,"Davis, Woodland/Yolo County CoC",Sheltered and Unsheltered Count,Asian,5.0,8.0,13.0
+CA-521,"Davis, Woodland/Yolo County CoC",Sheltered and Unsheltered Count,Black,54.0,70.0,124.0
+CA-521,"Davis, Woodland/Yolo County CoC",Sheltered and Unsheltered Count,Latino,96.0,166.0,262.0
+CA-521,"Davis, Woodland/Yolo County CoC",Sheltered and Unsheltered Count,Multi-Racial,4.0,1.0,5.0
+CA-521,"Davis, Woodland/Yolo County CoC",Sheltered and Unsheltered Count,Native American,7.0,21.0,28.0
+CA-521,"Davis, Woodland/Yolo County CoC",Sheltered and Unsheltered Count,Other,1.0,13.0,14.0
+CA-521,"Davis, Woodland/Yolo County CoC",Sheltered and Unsheltered Count,White,142.0,354.0,496.0
+CA-522,Humboldt County CoC,Sheltered and Unsheltered Count,Asian,6.0,12.0,18.0
+CA-522,Humboldt County CoC,Sheltered and Unsheltered Count,Black,8.0,18.0,26.0
+CA-522,Humboldt County CoC,Sheltered and Unsheltered Count,Latino,49.0,65.0,114.0
+CA-522,Humboldt County CoC,Sheltered and Unsheltered Count,Multi-Racial,29.0,40.0,69.0
+CA-522,Humboldt County CoC,Sheltered and Unsheltered Count,Native American,42.0,173.0,215.0
+CA-522,Humboldt County CoC,Sheltered and Unsheltered Count,Other,1.0,12.0,13.0
+CA-522,Humboldt County CoC,Sheltered and Unsheltered Count,White,244.0,874.0,1118.0
+CA-523,"Colusa, Glenn, Trinity Counties CoC",Sheltered and Unsheltered Count,Asian,0.0,1.0,1.0
+CA-523,"Colusa, Glenn, Trinity Counties CoC",Sheltered and Unsheltered Count,Black,2.0,3.0,5.0
+CA-523,"Colusa, Glenn, Trinity Counties CoC",Sheltered and Unsheltered Count,Latino,35.0,22.0,57.0
+CA-523,"Colusa, Glenn, Trinity Counties CoC",Sheltered and Unsheltered Count,Multi-Racial,1.0,5.0,6.0
+CA-523,"Colusa, Glenn, Trinity Counties CoC",Sheltered and Unsheltered Count,Native American,5.0,9.0,14.0
+CA-523,"Colusa, Glenn, Trinity Counties CoC",Sheltered and Unsheltered Count,Other,0.0,0.0,0.0
+CA-523,"Colusa, Glenn, Trinity Counties CoC",Sheltered and Unsheltered Count,White,76.0,89.0,165.0
+CA-524,Yuba City & County/Sutter County CoC,Sheltered-Only Count,Asian,3.0,0.0,3.0
+CA-524,Yuba City & County/Sutter County CoC,Sheltered-Only Count,Black,28.0,0.0,28.0
+CA-524,Yuba City & County/Sutter County CoC,Sheltered-Only Count,Latino,31.0,0.0,31.0
+CA-524,Yuba City & County/Sutter County CoC,Sheltered-Only Count,Multi-Racial,33.0,0.0,33.0
+CA-524,Yuba City & County/Sutter County CoC,Sheltered-Only Count,Native American,5.0,0.0,5.0
+CA-524,Yuba City & County/Sutter County CoC,Sheltered-Only Count,Other,1.0,0.0,1.0
+CA-524,Yuba City & County/Sutter County CoC,Sheltered-Only Count,White,145.0,0.0,145.0
+CA-525,El Dorado County CoC,Sheltered and Unsheltered Count,Asian,2.0,2.0,4.0
+CA-525,El Dorado County CoC,Sheltered and Unsheltered Count,Black,10.0,12.0,22.0
+CA-525,El Dorado County CoC,Sheltered and Unsheltered Count,Latino,20.0,24.0,44.0
+CA-525,El Dorado County CoC,Sheltered and Unsheltered Count,Multi-Racial,9.0,4.0,13.0
+CA-525,El Dorado County CoC,Sheltered and Unsheltered Count,Native American,4.0,14.0,18.0
+CA-525,El Dorado County CoC,Sheltered and Unsheltered Count,Other,2.0,2.0,4.0
+CA-525,El Dorado County CoC,Sheltered and Unsheltered Count,White,102.0,77.0,179.0
+CA-526,"Amador, Calaveras, Mariposa, Tuolumne Counties CoC",Sheltered and Unsheltered Count,Asian,2.0,1.0,3.0
+CA-526,"Amador, Calaveras, Mariposa, Tuolumne Counties CoC",Sheltered and Unsheltered Count,Black,11.0,2.0,13.0
+CA-526,"Amador, Calaveras, Mariposa, Tuolumne Counties CoC",Sheltered and Unsheltered Count,Latino,46.0,44.0,90.0
+CA-526,"Amador, Calaveras, Mariposa, Tuolumne Counties CoC",Sheltered and Unsheltered Count,Multi-Racial,7.0,28.0,35.0
+CA-526,"Amador, Calaveras, Mariposa, Tuolumne Counties CoC",Sheltered and Unsheltered Count,Native American,2.0,10.0,12.0
+CA-526,"Amador, Calaveras, Mariposa, Tuolumne Counties CoC",Sheltered and Unsheltered Count,Other,3.0,2.0,5.0
+CA-526,"Amador, Calaveras, Mariposa, Tuolumne Counties CoC",Sheltered and Unsheltered Count,White,123.0,438.0,561.0
+CA-527,Tehama County CoC,Sheltered-Only Count,Asian,1.0,0.0,1.0
+CA-527,Tehama County CoC,Sheltered-Only Count,Black,4.0,0.0,4.0
+CA-527,Tehama County CoC,Sheltered-Only Count,Latino,9.0,0.0,9.0
+CA-527,Tehama County CoC,Sheltered-Only Count,Multi-Racial,6.0,0.0,6.0
+CA-527,Tehama County CoC,Sheltered-Only Count,Native American,2.0,0.0,2.0
+CA-527,Tehama County CoC,Sheltered-Only Count,Other,0.0,0.0,0.0
+CA-527,Tehama County CoC,Sheltered-Only Count,White,55.0,0.0,55.0
+CA-529,Lake County CoC,Sheltered and Unsheltered Count,Asian,0.0,0.0,0.0
+CA-529,Lake County CoC,Sheltered and Unsheltered Count,Black,5.0,14.0,19.0
+CA-529,Lake County CoC,Sheltered and Unsheltered Count,Latino,30.0,54.0,84.0
+CA-529,Lake County CoC,Sheltered and Unsheltered Count,Multi-Racial,7.0,19.0,26.0
+CA-529,Lake County CoC,Sheltered and Unsheltered Count,Native American,32.0,81.0,113.0
+CA-529,Lake County CoC,Sheltered and Unsheltered Count,Other,2.0,3.0,5.0
+CA-529,Lake County CoC,Sheltered and Unsheltered Count,White,93.0,264.0,357.0
+CA-530,"Alpine, Inyo, Mono Counties CoC",Sheltered and Unsheltered Count,Asian,0.0,0.0,0.0
+CA-530,"Alpine, Inyo, Mono Counties CoC",Sheltered and Unsheltered Count,Black,0.0,0.0,0.0
+CA-530,"Alpine, Inyo, Mono Counties CoC",Sheltered and Unsheltered Count,Latino,10.0,9.0,19.0
+CA-530,"Alpine, Inyo, Mono Counties CoC",Sheltered and Unsheltered Count,Multi-Racial,0.0,1.0,1.0
+CA-530,"Alpine, Inyo, Mono Counties CoC",Sheltered and Unsheltered Count,Native American,11.0,5.0,16.0
+CA-530,"Alpine, Inyo, Mono Counties CoC",Sheltered and Unsheltered Count,Other,0.0,0.0,0.0
+CA-530,"Alpine, Inyo, Mono Counties CoC",Sheltered and Unsheltered Count,White,16.0,54.0,70.0
+CA-531,Nevada County CoC,Sheltered and Unsheltered Count,Asian,2.0,0.0,2.0
+CA-531,Nevada County CoC,Sheltered and Unsheltered Count,Black,9.0,5.0,14.0
+CA-531,Nevada County CoC,Sheltered and Unsheltered Count,Latino,29.0,6.0,35.0
+CA-531,Nevada County CoC,Sheltered and Unsheltered Count,Multi-Racial,8.0,12.0,20.0
+CA-531,Nevada County CoC,Sheltered and Unsheltered Count,Native American,3.0,7.0,10.0
+CA-531,Nevada County CoC,Sheltered and Unsheltered Count,Other,3.0,4.0,7.0
+CA-531,Nevada County CoC,Sheltered and Unsheltered Count,White,204.0,224.0,428.0
+CA-600,Los Angeles City & County CoC,Sheltered and Unsheltered Count,Asian,283.0,644.0,927.0
+CA-600,Los Angeles City & County CoC,Sheltered and Unsheltered Count,Black,8693.0,12467.0,21160.0
+CA-600,Los Angeles City & County CoC,Sheltered and Unsheltered Count,Latino,8900.0,21981.0,30881.0
+CA-600,Los Angeles City & County CoC,Sheltered and Unsheltered Count,Multi-Racial,232.0,1657.0,1889.0
+CA-600,Los Angeles City & County CoC,Sheltered and Unsheltered Count,Native American,160.0,896.0,1056.0
+CA-600,Los Angeles City & County CoC,Sheltered and Unsheltered Count,Other,104.0,279.0,383.0
+CA-600,Los Angeles City & County CoC,Sheltered and Unsheltered Count,White,3320.0,11585.0,14905.0
+CA-601,San Diego City and County CoC,Sheltered and Unsheltered Count,Asian,77.0,124.0,201.0
+CA-601,San Diego City and County CoC,Sheltered and Unsheltered Count,Black,923.0,958.0,1881.0
+CA-601,San Diego City and County CoC,Sheltered and Unsheltered Count,Latino,1881.0,1898.0,3779.0
+CA-601,San Diego City and County CoC,Sheltered and Unsheltered Count,Multi-Racial,126.0,199.0,325.0
+CA-601,San Diego City and County CoC,Sheltered and Unsheltered Count,Native American,47.0,143.0,190.0
+CA-601,San Diego City and County CoC,Sheltered and Unsheltered Count,Other,70.0,100.0,170.0
+CA-601,San Diego City and County CoC,Sheltered and Unsheltered Count,White,1371.0,2688.0,4059.0
+CA-602,"Santa Ana, Anaheim/Orange County CoC",Sheltered and Unsheltered Count,Asian,103.0,164.0,267.0
+CA-602,"Santa Ana, Anaheim/Orange County CoC",Sheltered and Unsheltered Count,Black,329.0,223.0,552.0
+CA-602,"Santa Ana, Anaheim/Orange County CoC",Sheltered and Unsheltered Count,Latino,1456.0,1777.0,3233.0
+CA-602,"Santa Ana, Anaheim/Orange County CoC",Sheltered and Unsheltered Count,Multi-Racial,51.0,77.0,128.0
+CA-602,"Santa Ana, Anaheim/Orange County CoC",Sheltered and Unsheltered Count,Native American,36.0,75.0,111.0
+CA-602,"Santa Ana, Anaheim/Orange County CoC",Sheltered and Unsheltered Count,Other,54.0,85.0,139.0
+CA-602,"Santa Ana, Anaheim/Orange County CoC",Sheltered and Unsheltered Count,White,1120.0,1772.0,2892.0
+CA-603,Santa Maria/Santa Barbara County CoC,Sheltered and Unsheltered Count,Asian,13.0,34.0,47.0
+CA-603,Santa Maria/Santa Barbara County CoC,Sheltered and Unsheltered Count,Black,66.0,48.0,114.0
+CA-603,Santa Maria/Santa Barbara County CoC,Sheltered and Unsheltered Count,Latino,381.0,505.0,886.0
+CA-603,Santa Maria/Santa Barbara County CoC,Sheltered and Unsheltered Count,Multi-Racial,19.0,15.0,34.0
+CA-603,Santa Maria/Santa Barbara County CoC,Sheltered and Unsheltered Count,Native American,11.0,26.0,37.0
+CA-603,Santa Maria/Santa Barbara County CoC,Sheltered and Unsheltered Count,Other,8.0,6.0,14.0
+CA-603,Santa Maria/Santa Barbara County CoC,Sheltered and Unsheltered Count,White,289.0,698.0,987.0
+CA-604,Bakersfield/Kern County CoC,Sheltered and Unsheltered Count,Asian,9.0,13.0,22.0
+CA-604,Bakersfield/Kern County CoC,Sheltered and Unsheltered Count,Black,169.0,239.0,408.0
+CA-604,Bakersfield/Kern County CoC,Sheltered and Unsheltered Count,Latino,426.0,630.0,1056.0
+CA-604,Bakersfield/Kern County CoC,Sheltered and Unsheltered Count,Multi-Racial,19.0,37.0,56.0
+CA-604,Bakersfield/Kern County CoC,Sheltered and Unsheltered Count,Native American,11.0,40.0,51.0
+CA-604,Bakersfield/Kern County CoC,Sheltered and Unsheltered Count,Other,7.0,13.0,20.0
+CA-604,Bakersfield/Kern County CoC,Sheltered and Unsheltered Count,White,365.0,691.0,1056.0
+CA-606,Long Beach CoC,Sheltered and Unsheltered Count,Asian,23.0,81.0,104.0
+CA-606,Long Beach CoC,Sheltered and Unsheltered Count,Black,350.0,773.0,1123.0
+CA-606,Long Beach CoC,Sheltered and Unsheltered Count,Latino,246.0,718.0,964.0
+CA-606,Long Beach CoC,Sheltered and Unsheltered Count,Multi-Racial,48.0,241.0,289.0
+CA-606,Long Beach CoC,Sheltered and Unsheltered Count,Native American,13.0,65.0,78.0
+CA-606,Long Beach CoC,Sheltered and Unsheltered Count,Other,0.0,0.0,0.0
+CA-606,Long Beach CoC,Sheltered and Unsheltered Count,White,241.0,577.0,818.0
+CA-607,Pasadena CoC,Sheltered and Unsheltered Count,Asian,5.0,0.0,5.0
+CA-607,Pasadena CoC,Sheltered and Unsheltered Count,Black,69.0,64.0,133.0
+CA-607,Pasadena CoC,Sheltered and Unsheltered Count,Latino,113.0,145.0,258.0
+CA-607,Pasadena CoC,Sheltered and Unsheltered Count,Multi-Racial,5.0,13.0,18.0
+CA-607,Pasadena CoC,Sheltered and Unsheltered Count,Native American,2.0,10.0,12.0
+CA-607,Pasadena CoC,Sheltered and Unsheltered Count,Other,0.0,2.0,2.0
+CA-607,Pasadena CoC,Sheltered and Unsheltered Count,White,41.0,87.0,128.0
+CA-608,Riverside City & County CoC,Sheltered-Only Count,Asian,12.0,0.0,12.0
+CA-608,Riverside City & County CoC,Sheltered-Only Count,Black,398.0,0.0,398.0
+CA-608,Riverside City & County CoC,Sheltered-Only Count,Latino,813.0,0.0,813.0
+CA-608,Riverside City & County CoC,Sheltered-Only Count,Multi-Racial,16.0,0.0,16.0
+CA-608,Riverside City & County CoC,Sheltered-Only Count,Native American,19.0,0.0,19.0
+CA-608,Riverside City & County CoC,Sheltered-Only Count,Other,20.0,0.0,20.0
+CA-608,Riverside City & County CoC,Sheltered-Only Count,White,530.0,0.0,530.0
+CA-609,San Bernardino City & County CoC,Sheltered and Unsheltered Count,Asian,20.0,30.0,50.0
+CA-609,San Bernardino City & County CoC,Sheltered and Unsheltered Count,Black,332.0,559.0,891.0
+CA-609,San Bernardino City & County CoC,Sheltered and Unsheltered Count,Latino,419.0,1076.0,1495.0
+CA-609,San Bernardino City & County CoC,Sheltered and Unsheltered Count,Multi-Racial,69.0,20.0,89.0
+CA-609,San Bernardino City & County CoC,Sheltered and Unsheltered Count,Native American,16.0,64.0,80.0
+CA-609,San Bernardino City & County CoC,Sheltered and Unsheltered Count,Other,4.0,25.0,29.0
+CA-609,San Bernardino City & County CoC,Sheltered and Unsheltered Count,White,340.0,1281.0,1621.0
+CA-611,"Oxnard, San Buenaventura/Ventura County CoC",Sheltered and Unsheltered Count,Asian,10.0,16.0,26.0
+CA-611,"Oxnard, San Buenaventura/Ventura County CoC",Sheltered and Unsheltered Count,Black,64.0,72.0,136.0
+CA-611,"Oxnard, San Buenaventura/Ventura County CoC",Sheltered and Unsheltered Count,Latino,483.0,605.0,1088.0
+CA-611,"Oxnard, San Buenaventura/Ventura County CoC",Sheltered and Unsheltered Count,Multi-Racial,16.0,30.0,46.0
+CA-611,"Oxnard, San Buenaventura/Ventura County CoC",Sheltered and Unsheltered Count,Native American,19.0,22.0,41.0
+CA-611,"Oxnard, San Buenaventura/Ventura County CoC",Sheltered and Unsheltered Count,Other,1.0,6.0,7.0
+CA-611,"Oxnard, San Buenaventura/Ventura County CoC",Sheltered and Unsheltered Count,White,334.0,680.0,1014.0
+CA-612,Glendale CoC,Sheltered and Unsheltered Count,Asian,4.0,5.0,9.0
+CA-612,Glendale CoC,Sheltered and Unsheltered Count,Black,9.0,18.0,27.0
+CA-612,Glendale CoC,Sheltered and Unsheltered Count,Latino,50.0,22.0,72.0
+CA-612,Glendale CoC,Sheltered and Unsheltered Count,Multi-Racial,6.0,3.0,9.0
+CA-612,Glendale CoC,Sheltered and Unsheltered Count,Native American,0.0,1.0,1.0
+CA-612,Glendale CoC,Sheltered and Unsheltered Count,Other,0.0,0.0,0.0
+CA-612,Glendale CoC,Sheltered and Unsheltered Count,White,26.0,31.0,57.0
+CA-613,Imperial County CoC,Sheltered and Unsheltered Count,Asian,0.0,15.0,15.0
+CA-613,Imperial County CoC,Sheltered and Unsheltered Count,Black,12.0,84.0,96.0
+CA-613,Imperial County CoC,Sheltered and Unsheltered Count,Latino,98.0,560.0,658.0
+CA-613,Imperial County CoC,Sheltered and Unsheltered Count,Multi-Racial,0.0,26.0,26.0
+CA-613,Imperial County CoC,Sheltered and Unsheltered Count,Native American,9.0,29.0,38.0
+CA-613,Imperial County CoC,Sheltered and Unsheltered Count,Other,0.0,15.0,15.0
+CA-613,Imperial County CoC,Sheltered and Unsheltered Count,White,14.0,646.0,660.0
+CA-614,San Luis Obispo County CoC,Sheltered and Unsheltered Count,Asian,1.0,5.0,6.0
+CA-614,San Luis Obispo County CoC,Sheltered and Unsheltered Count,Black,21.0,35.0,56.0
+CA-614,San Luis Obispo County CoC,Sheltered and Unsheltered Count,Latino,163.0,181.0,344.0
+CA-614,San Luis Obispo County CoC,Sheltered and Unsheltered Count,Multi-Racial,15.0,47.0,62.0
+CA-614,San Luis Obispo County CoC,Sheltered and Unsheltered Count,Native American,5.0,27.0,32.0
+CA-614,San Luis Obispo County CoC,Sheltered and Unsheltered Count,Other,2.0,9.0,11.0
+CA-614,San Luis Obispo County CoC,Sheltered and Unsheltered Count,White,168.0,496.0,664.0

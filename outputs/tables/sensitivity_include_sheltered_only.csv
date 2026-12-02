@@ -1,0 +1,8 @@
+model,term,odds_ratio,ci_low,ci_high,p_value
+M2 with the 7 sheltered-only CoCs,race[Asian],1.284,0.984,1.677,0.0659
+M2 with the 7 sheltered-only CoCs,race[Black],1.781,1.419,2.234,0.0
+M2 with the 7 sheltered-only CoCs,race[Latino],1.359,1.17,1.578,0.0001
+M2 with the 7 sheltered-only CoCs,race[Multi-Racial],1.031,0.666,1.596,0.8927
+M2 with the 7 sheltered-only CoCs,race[Native American],0.793,0.628,1.003,0.0526
+M2 with the 7 sheltered-only CoCs,race[Other],1.028,0.727,1.452,0.8774
+M2 with the 7 sheltered-only CoCs,bedc,1.467,1.207,1.782,0.0001
